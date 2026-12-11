@@ -1,13 +1,12 @@
-# Python-generated files
+# Python generated files
 __pycache__/
-*.py[oc]
+*.py[cod]
+*.egg-info/
 build/
 dist/
-wheels/
-*.egg-info
 
-# Virtual environments
-.venv
+# Virtual environment
+.venv/
 
 # Testing and linting
 .pytest_cache/
@@ -17,3 +16,11 @@ htmlcov/
 
 # Environment variables
 .env
+.env.*
+!.env.example
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
